@@ -73,7 +73,7 @@ Explores customer purchasing behaviour, transaction frequency, and customer sale
 
 Presents geographic sales distribution and cancellation activity across different periods and markets.
 
-![Geographic and Cancellation Analysis](Dashboard/Customer_Analysis.png)
+![Geographic and Cancellation Analysis](Dashboard/Geographic_and_Cancellation_Analysis.png)
 
 *Note: The dashboard screenshots are static previews. The interactive report is available as a Power BI file in the repository.*
 
