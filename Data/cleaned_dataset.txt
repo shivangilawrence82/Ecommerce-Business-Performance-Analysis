@@ -1,0 +1,9 @@
+PROCESSED DATASET
+
+The following dataset contains the cleaned and transformed data prepared using Python during the data preprocessing phase. It is ready for further analysis and dashboard development.
+
+Processed Dataset Link:
+https://drive.google.com/file/d/1uvNky_rtJ-tDVyrA1Q0Bfs2P4PtthiQS/view?usp=drive_link
+
+NOTE:
+For access to the original, raw dataset, please refer to the dataset_link.txt file in this folder.
